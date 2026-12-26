@@ -51,7 +51,7 @@ export function ResourceMonitorApp() {
         height: 190,
         series: [
           {},
-          { label: 'HTTP Requests', stroke: '#244CDB', width: 2 },
+          { label: 'HTTP Requests', stroke: '#C43B10', width: 2 },
           { label: 'Process RSS (MiB)', stroke: '#15803D', width: 2 },
         ],
       },

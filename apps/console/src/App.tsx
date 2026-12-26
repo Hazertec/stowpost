@@ -132,8 +132,66 @@ function AuthGate({ needsSetup, onDone }: { needsSetup: boolean; onDone: () => v
   };
 
   return (
-    <main style={{ maxWidth: 420, margin: '64px auto', padding: 20 }}>
-      <div className="panel">
+    <main
+      style={{
+        maxWidth: 920,
+        margin: '48px auto',
+        padding: 20,
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+        gap: 16,
+        alignItems: 'stretch',
+      }}
+    >
+      <section
+        className="panel"
+        style={{
+          marginBottom: 0,
+          display: 'grid',
+          gap: 12,
+          alignContent: 'space-between',
+          background: 'var(--bg-elevated)',
+        }}
+      >
+        <div style={{ display: 'grid', gap: 10 }}>
+          <img
+            src="/brand/hero-banner-desktop.webp"
+            alt="STOWPOST Self-hosted storage hardware mark"
+            style={{
+              width: '100%',
+              height: 'auto',
+              borderRadius: 'var(--radius)',
+              border: '1px solid var(--border)',
+              display: 'block',
+            }}
+          />
+          <div style={{ fontSize: 12, color: 'var(--text-muted)', lineHeight: 1.55 }}>
+            Self-hosted object storage, media delivery, static website deployment, and optional Telegram MTProto
+            archiving on hardware you control.
+          </div>
+        </div>
+        <div
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+            gap: 8,
+            fontSize: 11,
+            borderTop: '1px solid var(--border)',
+            paddingTop: 10,
+          }}
+        >
+          <div>
+            <span className="metric-label">Protocols</span>
+            <div className="mono">REST · S3 · WebDAV · TUS</div>
+          </div>
+          <div>
+            <span className="metric-label">License</span>
+            <div className="mono">GPL-3.0-only · Zero Lock-In</div>
+          </div>
+        </div>
+      </section>
+
+      <section className="panel" style={{ marginBottom: 0 }}>
         <div style={{ marginBottom: 14 }}>
           <StowpostLogo />
         </div>
@@ -182,7 +240,7 @@ function AuthGate({ needsSetup, onDone }: { needsSetup: boolean; onDone: () => v
             {busy ? 'Authenticating...' : needsSetup ? 'Initialize STOWPOST' : 'Sign In'}
           </button>
         </form>
-      </div>
+      </section>
     </main>
   );
 }
@@ -542,7 +600,14 @@ function VirtualConsoleShell() {
   };
 
   const renderWindowApp = (win: WindowInstance) => (
-    <Suspense fallback={<div className="muted">Loading {win.title}...</div>}>
+    <Suspense
+      fallback={
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: 12, fontSize: 12 }} className="muted">
+          <img src="/brand/logo-loading.svg" alt="" width={18} height={18} />
+          <span>Loading {win.title}...</span>
+        </div>
+      }
+    >
       {renderApplication(win.appId, win.id, win.props)}
     </Suspense>
   );

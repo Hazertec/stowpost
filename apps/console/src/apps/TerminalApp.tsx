@@ -48,9 +48,10 @@ function XtermTabInstance({
       fontSize: 12,
       scrollback: 1000,
       theme: {
-        background: '#111315',
-        foreground: '#E9EDF1',
-        cursor: '#7195FF',
+        background: '#12100F',
+        foreground: '#F5EFE6',
+        cursor: '#FF480E',
+        selectionBackground: '#3D1D14',
       },
     });
     const fit = new FitAddon();
@@ -60,9 +61,9 @@ function XtermTabInstance({
     termRef.current = term;
     fitRef.current = fit;
 
-    const prompt = () => term.write('\r\n\x1b[34mstowpost>\x1b[0m ');
+    const prompt = () => term.write('\r\n\x1b[38;5;202mstowpost>\x1b[0m ');
     term.writeln('STOWPOST Virtual Terminal — authorized application commands only.');
-    term.write('\x1b[34mstowpost>\x1b[0m ');
+    term.write('\x1b[38;5;202mstowpost>\x1b[0m ');
 
     const runCommand = async (raw: string) => {
       const cmd = raw.trim();
@@ -72,7 +73,7 @@ function XtermTabInstance({
       }
       if (cmd === 'clear') {
         term.clear();
-        term.write('\x1b[34mstowpost>\x1b[0m ');
+        term.write('\x1b[38;5;202mstowpost>\x1b[0m ');
         return;
       }
       historyRef.current = [...historyRef.current.slice(-99), cmd];

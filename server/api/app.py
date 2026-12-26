@@ -48,7 +48,7 @@ def create_app(config: StowpostConfig | None = None, *, enable_worker: bool | No
 
     app = FastAPI(
         title="STOWPOST API",
-        version="2.1.0",
+        version="2.2.0",
         description="Open-source self-hostable storage, media delivery, and static web hosting infrastructure.",
         openapi_url="/v1/openapi.json",
         docs_url="/v1/docs",
@@ -92,7 +92,9 @@ def create_app(config: StowpostConfig | None = None, *, enable_worker: bool | No
         base_host = container.config.base_domain.split(":")[0].lower()
         if (
             host_header
-            and not request.url.path.startswith(("/v1", "/s3", "/dav", "/images", "/i/", "/videos", "/s/", "/metrics", "/sites/"))
+            and not request.url.path.startswith(
+                ("/v1", "/s3", "/dav", "/images", "/i/", "/videos", "/s/", "/metrics", "/sites/", "/brand/", "/icons/", "/manifest.webmanifest", "/favicon", "/apple-touch-icon")
+            )
             and (host_header.endswith(sites_suffix) or host_header not in ("localhost", "127.0.0.1", base_host))
         ):
             try:
@@ -138,7 +140,12 @@ def create_app(config: StowpostConfig | None = None, *, enable_worker: bool | No
     async def prometheus_metrics():
         return Response(content=generate_latest(), media_type=CONTENT_TYPE_LATEST)
 
-    console_dist = Path(__file__).resolve().parents[2] / "apps" / "console" / "dist"
+    repo_root = Path(__file__).resolve().parents[2]
+    brand_docs_dir = repo_root / "public" / "brand"
+    if brand_docs_dir.is_dir():
+        app.mount("/brand-kit", StaticFiles(directory=str(brand_docs_dir)), name="brand-kit")
+
+    console_dist = repo_root / "apps" / "console" / "dist"
     if console_dist.is_dir():
         app.mount("/", StaticFiles(directory=str(console_dist), html=True), name="console")
 

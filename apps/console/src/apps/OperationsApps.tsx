@@ -599,6 +599,74 @@ export function SettingsApp({ onSavePreferences, onStatus }: { onSavePreferences
           </table>
         </div>
       </div>
+
+      <div className="panel">
+        <div className="topbar" style={{ marginBottom: 10 }}>
+          <strong>Brand Identity &amp; Design System</strong>
+          <div className="row-actions">
+            <a className="btn btn-sm" href="/brand-kit/guidelines/brand-guidelines.pdf" target="_blank" rel="noreferrer">
+              Brand Guidelines PDF
+            </a>
+            <a className="btn btn-sm" href="/brand-kit/guidelines/design-tokens.json" target="_blank" rel="noreferrer">
+              Design Tokens JSON
+            </a>
+          </div>
+        </div>
+        <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', alignItems: 'center' }}>
+          <div
+            style={{
+              background: '#12100F',
+              padding: 10,
+              borderRadius: 10,
+              border: '1px solid #433530',
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 10,
+            }}
+          >
+            <img src="/brand/logo-transparent.png" alt="STOWPOST Segmented S Mark" width={40} height={40} />
+            <div style={{ color: '#F5EFE6' }}>
+              <div style={{ fontWeight: 800, fontSize: 14, letterSpacing: '0.02em' }}>STOWPOST</div>
+              <div className="mono" style={{ fontSize: 11, color: '#B3A79C' }}>Self-hosted storage</div>
+            </div>
+          </div>
+          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
+            {[
+              { name: 'Vermilion Mark', hex: '#FF480E' },
+              { name: 'AA Action', hex: '#C43B10' },
+              { name: 'Warm Alabaster', hex: '#FAF6F0' },
+              { name: 'Obsidian Chassis', hex: '#12100F' },
+              { name: 'Amber Core', hex: '#D0A276' },
+            ].map((swatch) => (
+              <div
+                key={swatch.hex}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 6,
+                  padding: '4px 8px',
+                  border: '1px solid var(--border)',
+                  borderRadius: 'var(--radius)',
+                  fontSize: 11,
+                }}
+              >
+                <span
+                  style={{
+                    width: 14,
+                    height: 14,
+                    borderRadius: 3,
+                    background: swatch.hex,
+                    border: '1px solid var(--border-strong)',
+                    display: 'inline-block',
+                  }}
+                />
+                <span>{swatch.name}</span>
+                <span className="mono muted">{swatch.hex}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
