@@ -1,0 +1,4 @@
+STOWPOST Brand & Design Assets
+Maintainer: Akash DV (theakashdv)
+License: GPL-3.0-only (project repository)
+Generated with OriginSpark-MCP: 2026-12-26T15:45:59.383510+00:00

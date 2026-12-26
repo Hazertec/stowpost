@@ -1,0 +1,75 @@
+{
+  "brand_name": "STOWPOST",
+  "developer_or_parent": "STOWPOST Contributors (Founder: Akash DV)",
+  "tagline": "Self-hosted storage",
+  "industry": "Open-Source Storage, Media Delivery & Web Hosting Infrastructure",
+  "audience": "Developers, Self-Hosters & Infrastructure Operators",
+  "source_path": "C:\\Users\\theak\\OneDrive\\Desktop\\Telegram-Storage\\stowpost\\brand-source\\original\\stowpost-mark-source.jpg",
+  "source_format": "jpeg",
+  "source_width": 1254,
+  "source_height": 1254,
+  "aspect_ratio": 1.0,
+  "has_existing_transparency": false,
+  "recommended_orientation": "square",
+  "geometry_summary": "Square lockup (1254x1254px, aspect 1.0:1) with dominant foreground palette #C43B10 / #FF480E / #111011 against #FDF9F0 backdrop.",
+  "personality_traits": [
+    "precision-engineered",
+    "high-contrast",
+    "source-faithful",
+    "vibrant"
+  ],
+  "palette": {
+    "primary": "#C43B10",
+    "secondary": "#FF480E",
+    "accent": "#FF5E2B",
+    "dark_neutral": "#111011",
+    "light_neutral": "#F7F3EC",
+    "background_detected": "#FDF9F0",
+    "surface_light": "#FAF6F0",
+    "surface_dark": "#12100F",
+    "text_light": "#111011",
+    "text_dark": "#F5EFE6",
+    "border_light": "#DDD4C8",
+    "border_dark": "#2D2824",
+    "success": "#10B981",
+    "warning": "#F59E0B",
+    "error": "#EF4444",
+    "extracted_swatches": [
+      "#FAF6F0",
+      "#D0A276",
+      "#FF480E",
+      "#111011",
+      "#F25F2D",
+      "#C43B10"
+    ],
+    "contrast_primary_on_light": 4.9,
+    "contrast_primary_on_dark": 6.22
+  },
+  "typography": {
+    "display_family": "\"Space Grotesk\", \"IBM Plex Sans\", Inter, system-ui, sans-serif",
+    "heading_family": "\"IBM Plex Sans\", Inter, system-ui, sans-serif",
+    "body_family": "\"IBM Plex Sans\", Inter, system-ui, sans-serif",
+    "mono_family": "\"IBM Plex Mono\", \"Geist Mono\", ui-monospace, monospace",
+    "font_license_note": "Typography family is recommended as a geometric sans-serif substitute (Space Grotesk / Inter, OFL-1.1); source wordmark letterforms are preserved without assuming an unverified commercial font license.",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "line_heights": {
+      "tight": 1.15,
+      "snug": 1.3,
+      "normal": 1.5,
+      "relaxed": 1.65
+    },
+    "letter_spacing": {
+      "tight": "-0.025em",
+      "normal": "0em",
+      "wide": "0.04em"
+    }
+  },
+  "limitations": [
+    "Source logo arrived without an alpha channel; transparent PNG/WebP variants use color-distance alpha matting."
+  ]
+}

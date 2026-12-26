@@ -1,21 +1,18 @@
 export function StowpostLogo() {
   return (
-    <div className="brand" aria-label="STOWPOST FOUNDRY">
-      <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <circle cx="16" cy="16" r="15" fill="#1D4ED8" />
-        <path
-          d="M9 12.5C12.5 9.5 19.5 9.5 23 12.5C20 14.5 12 14.5 9 12.5Z"
-          fill="#FFFFFF"
-          fillOpacity="0.95"
-        />
-        <path
-          d="M8.5 17C12.5 14.2 19.5 14.2 23.5 17C19.8 19.4 12.2 19.4 8.5 17Z"
-          fill="#DBEAFE"
-        />
-        <path
-          d="M9.5 21.5C13 19.2 19 19.2 22.5 21.5C19.2 23.6 12.8 23.6 9.5 21.5Z"
-          fill="#93C5FD"
-        />
+    <div className="brand" aria-label="STOWPOST Console">
+      <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="62" height="62" rx="13" fill="#12100F" stroke="#433530" strokeWidth="1.5" />
+        <g transform="translate(6,6) scale(0.08125)">
+          <path
+            d="M 203 51 L 613 51 L 466 189 L 174 189 L 174 249 L 368 387 L 142 387 A 174 168 0 0 1 203 51 Z"
+            fill="#FF480E"
+          />
+          <path
+            d="M 437 589 L 27 589 L 174 451 L 466 451 L 466 391 L 272 253 L 498 253 A 174 168 0 0 1 437 589 Z"
+            fill="#FF480E"
+          />
+        </g>
       </svg>
       <div className="brand-text">
         <span className="brand-wordmark">STOWPOST</span>

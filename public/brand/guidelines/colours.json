@@ -1,0 +1,27 @@
+{
+  "primary": "#C43B10",
+  "secondary": "#FF480E",
+  "accent": "#FF5E2B",
+  "dark_neutral": "#111011",
+  "light_neutral": "#F7F3EC",
+  "background_detected": "#FDF9F0",
+  "surface_light": "#FAF6F0",
+  "surface_dark": "#12100F",
+  "text_light": "#111011",
+  "text_dark": "#F5EFE6",
+  "border_light": "#DDD4C8",
+  "border_dark": "#2D2824",
+  "success": "#10B981",
+  "warning": "#F59E0B",
+  "error": "#EF4444",
+  "extracted_swatches": [
+    "#FAF6F0",
+    "#D0A276",
+    "#FF480E",
+    "#111011",
+    "#F25F2D",
+    "#C43B10"
+  ],
+  "contrast_primary_on_light": 4.9,
+  "contrast_primary_on_dark": 6.22
+}
